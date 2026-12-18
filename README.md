@@ -1,42 +1,46 @@
-# Nuclide Valley — Vale dos Nuclídeos
+# Nuclide Valley
 
-Projeto científico e educacional para construir uma representação topográfica tridimensional da estabilidade nuclear em função das meias-vidas dos nuclídeos.
+A scientific and educational project to create a three-dimensional topographic representation of nuclear stability based on nuclide half-lives.
 
-## Objetivo
+## Objective
 
-- Eixo horizontal X: número de massa (A).
-- Eixo horizontal Y: número atômico (Z).
-- Altura: transformação logarítmica decrescente da meia-vida nuclear.
-- Nuclídeos estáveis ou com meia-vida próxima ou superior à idade do Universo: altura zero.
-- Nuclídeos com as menores meias-vidas: altura máxima.
-- A construção no Blender será dedicada exclusivamente ao vale das meias-vidas.
+- Horizontal X-axis: mass number (A).
+- Horizontal Y-axis: atomic number (Z).
+- Height: a monotonically decreasing logarithmic transformation of nuclear half-life.
+- Stable nuclides and those with half-lives comparable to or greater than the age of the Universe: zero height.
+- Nuclides with the shortest half-lives: maximum height.
+- Blender modeling will focus exclusively on the half-life valley.
 
-## Fluxo de desenvolvimento
+## Development Workflow
 
-1. Coletar os dados brutos e preservar sua proveniência.
-2. Normalizar e validar as informações nucleares.
-3. Calcular as alturas e os parâmetros geométricos.
-4. Construir e testar as malhas no Blender executado via Google Colab.
-5. Otimizar e documentar os resultados.
+1. Collect raw data and preserve its provenance.
+2. Normalize and validate nuclear data.
+3. Calculate heights and geometric parameters.
+4. Build and test meshes using Blender running in Google Colab.
+5. Optimize and document the results.
 
-Fontes iniciais: [IAEA LiveChart](https://nds.iaea.org/relnsd/v1/data?fields=ground_states&nuclides=all) e [NNDC NuDat](https://www.nndc.bnl.gov/nudat3/).
+Initial sources: [IAEA LiveChart](https://nds.iaea.org/relnsd/v1/data?fields=ground_states&nuclides=all) and [NNDC NuDat](https://www.nndc.bnl.gov/nudat3/).
 
-## Convenções CSV
+## CSV Conventions
 
-- Codificação UTF-8.
-- Separador de colunas: vírgula.
-- Separador decimal: ponto (padrão Inglês — EUA).
-- Delimitador de texto: aspas duplas.
-- Notação científica: `2.5e-12`.
-- Dados ausentes: campos vazios.
-- Nomes das colunas: inglês.
+- Encoding: UTF-8.
+- Field separator: comma.
+- Decimal separator: period (US English convention).
+- Text delimiter: double quotation marks.
+- Scientific notation: `2.5e-12`.
+- Missing data: empty fields.
+- Column names: English.
 
-## Transformação da meia-vida
+## Half-Life Transformation
 
-A nova implementação reaproveitará a função logarítmica inversa normalizada do projeto anterior, não a função simples 1/T.
+The new implementation will reuse the decreasing, normalized logarithmic function from the previous project, rather than the simple reciprocal function 1/T.
 
-Forma proposta: H = 100 × ln(Tmax/T) / ln(Tmax/Tmin), limitada ao intervalo [0, 100]. Nuclídeos estáveis recebem H = 0. T é a meia-vida em segundos. Os parâmetros provisórios são Tmax = 4.35e17 s e Tmin = 1.3e-21 s; serão validados após a coleta atualizada.
+Proposed formula: H = 100 × ln(Tmax/T) / ln(Tmax/Tmin), clamped to the interval [0, 100]. Stable nuclides are assigned H = 0. T is the half-life in seconds. The provisional parameters are Tmax = 4.35e17 s and Tmin = 1.3e-21 s; they will be validated after the updated data have been collected.
 
-## Estado
+## Status
 
-Repositório inicial. A coleta, a validação dos dados e a implementação dos scripts ainda não foram realizadas.
+Initial repository. Data collection, validation, and script implementation have not yet been carried out.
+
+## Project Language
+
+English is the standard language for project documentation, source code, comments, file names, column names, and commit messages.
