@@ -293,9 +293,23 @@ SHA-256 of the final CSV: `993684b22921860d6ea444d06b79e54702e0dbf269962028994a2
 
 The original and canonical data remain unchanged.
 
+## Blender Input
+
+[`nuclides_blender.csv`](data/processed/nuclides_blender.csv) is generated directly from the final geometry input. Its four columns are `nuclide,A,Z,height`, where A and Z correspond to the Blender X and Y coordinates and height to the Blender Z coordinate. The script obtains the minimum and maximum time values directly from the final CSV (8.608e-23 and 4.35e17 seconds, respectively) and applies the normalized decreasing logarithmic transformation defined above.
+
+All 3,398 records are retained: 282 heights are zero, 78 are 100, and 3,038 lie strictly between 0 and 100. All heights are numeric, with up to 12 significant digits. These are geometry values, including synthetic adjustments documented in the preceding section.
+
+Reproduce the CSV:
+
+```bash
+python scripts/build_blender_dataset.py
+```
+
+SHA-256: `518f50a9f05c5b3bcff470a09429d3cd1aa8634d8e2c2c1c9bae57d67234b792`
+
 ## Status
 
-Initial ENSDF data extraction is complete. The original ENSDF archive, processed CSV, original IAEA LiveChart export and extraction methodology are available. The initial consistency audit and canonical ENSDF dataset are complete. The height parameters and final geometry input are complete. Blender mesh construction remains pending.
+Initial ENSDF data extraction is complete. The original ENSDF archive, processed CSV, original IAEA LiveChart export and extraction methodology are available. The initial consistency audit and canonical ENSDF dataset are complete. The height parameters, final geometry input and Blender height CSV are complete. Blender mesh construction remains pending.
 
 ## Project Language
 
