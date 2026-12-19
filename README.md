@@ -31,16 +31,26 @@ Initial sources: [IAEA LiveChart](https://nds.iaea.org/relnsd/v1/data?fields=gro
 - Missing data: empty fields.
 - Column names: English.
 
+## IAEA LiveChart Data Collection
+
+Source: [IAEA Nuclear Data Services — LiveChart API (ground states, all nuclides)](https://nds.iaea.org/relnsd/v1/data?fields=ground_states&nuclides=all).
+
+The original API export is stored without modification as [`data/raw/livechart.csv`](data/raw/livechart.csv). It is a complementary source for ground-state nuclear properties, including reported half-lives, their units and the source-provided `half_life_sec` field. Comparison with the independently extracted ENSDF dataset is pending.
+
+SHA-256 of the original CSV:
+
+`8aee5dc431af1e35fcb49746387b83e927b3c300e7787defbda621a08212c795`
+
 ## ENSDF Data Collection and Conversion
 
 Source: [NNDC Evaluated Nuclear Structure Data File (ENSDF) archival datasets](https://www.nndc.bnl.gov/ensarchivals/).
 
 | File | Repository path |
 | --- | --- |
-| Original archive | `data/raw/ensdf_261207.zip` (pending upload) |
+| Original archive | [`data/raw/ensdf_261207.zip`](data/raw/ensdf_261207.zip) |
 | Processed dataset | [`data/processed/ensdf_nuclides.csv`](data/processed/ensdf_nuclides.csv) |
 
-The original ZIP is preserved without modification locally. The filename identifies the 2026-12-07 archive edition. The processed CSV contains one selected record per nuclide, rather than all nuclear levels or reaction datasets.
+The original ZIP is preserved without modification in the repository. The filename identifies the 2026-12-07 archive edition. The processed CSV contains one selected record per nuclide, rather than all nuclear levels or reaction datasets.
 
 ### Extraction procedure
 
@@ -123,7 +133,7 @@ SHA-256 of the processed CSV:
 
 `f3efb0b411d327be062231ea72c5c4813674f061ec15ea0cb67241bbb6864408`
 
-The original archive is not yet checked into the repository because the upload connector rejected its size. The CSV contains extracted nuclear data only; no topographic heights have been calculated.
+The CSV contains extracted nuclear data only; no topographic heights have been calculated.
 
 ## Half-Life Transformation
 
@@ -133,7 +143,7 @@ Proposed formula: H = 100 × ln(Tmax/T) / ln(Tmax/Tmin), clamped to the interval
 
 ## Status
 
-Initial ENSDF data extraction is complete. The processed CSV and extraction methodology are available. Upload of the original archive, independent data validation and Blender script implementation remain pending.
+Initial ENSDF data extraction is complete. The original ENSDF archive, processed CSV, original IAEA LiveChart export and extraction methodology are available. Independent data validation and Blender script implementation remain pending.
 
 ## Project Language
 
