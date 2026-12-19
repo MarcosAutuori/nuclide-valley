@@ -33,9 +33,54 @@ Initial sources: [IAEA LiveChart](https://nds.iaea.org/relnsd/v1/data?fields=gro
 
 ## IAEA LiveChart Data Collection
 
-Source: [IAEA Nuclear Data Services — LiveChart API (ground states, all nuclides)](https://nds.iaea.org/relnsd/v1/data?fields=ground_states&nuclides=all).
+### Source and provenance
 
-The original API export is stored without modification as [`data/raw/livechart.csv`](data/raw/livechart.csv). It is a complementary source for ground-state nuclear properties, including reported half-lives, their units and the source-provided `half_life_sec` field. Comparison with the independently extracted ENSDF dataset is pending.
+- **Provider:** International Atomic Energy Agency (IAEA), Nuclear Data Section (NDS), Vienna, Austria.
+- **Database:** [LiveChart of Nuclides](https://www-nds.iaea.org/relnsd/vcharthtml/VChartHTML.html).
+- **Access method:** [LiveChart Data Download API, version 1](https://nds.iaea.org/relnsd/vcharthtml/api_v0_guide.html).
+- **Original file:** [`data/raw/livechart.csv`](data/raw/livechart.csv).
+- **Source-recorded extraction date:** 2023-10-18, as recorded in every row of the file's `Extraction_date` column. This is not the date the file was added to the repository.
+
+LiveChart is an IAEA interface to evaluated nuclear structure and decay data. Its API documentation identifies ENSDF as a principal source and lists an April 2022 ENSDF snapshot, as well as complementary evaluations including AME2020, NUBASE2020, RIPL and other nuclear-property datasets. The publication cut-off dates and evaluation authors in the CSV provide additional per-record provenance.
+
+### Retrieval method
+
+The dataset corresponds to the following HTTP GET request:
+
+[Download all ground-state records as CSV](https://nds.iaea.org/relnsd/v1/data?fields=ground_states&nuclides=all)
+
+```text
+https://nds.iaea.org/relnsd/v1/data?fields=ground_states&nuclides=all
+```
+
+- `fields=ground_states`: requests nuclide and ground-state properties.
+- `nuclides=all`: includes every ground state exposed by this API query.
+
+The original export is retained byte-for-byte, without filtering, renaming columns, or recalculating values. Repeating the request in the future may return a different dataset.
+
+### Dataset contents and relevance
+
+The archived file contains 3,386 data rows and 55 columns, with 3,386 distinct (Z, N) pairs spanning Z = 0 through 118 (including the free neutron). This coverage applies to the archived snapshot, not necessarily to every nuclide known today.
+
+Key fields for Nuclide Valley:
+
+| Original field | Purpose |
+| --- | --- |
+| `z`, `n`, `symbol` | Proton number, neutron number and element symbol; mass number can be derived as A = Z + N. |
+| `energy`, `energy_shift`, `jp` | Level energy, energy shift and spin/parity. |
+| `half_life`, `unit_hl` | Reported half-life or width and its unit. |
+| `operator_hl`, `unc_hl` | Qualifier and reported uncertainty. |
+| `half_life_sec`, `unc_hls` | Source-provided seconds value and its uncertainty. |
+| `decay_1` through `decay_3` | Main decay modes, with associated intensities and uncertainties. |
+| `ENSDFpublicationcut-off`, `ENSDFauthors`, `Extraction_date` | Evaluation and export provenance. |
+
+The CSV also retains atomic masses, abundance, binding energy and other nuclear properties. No topographic height has been calculated. The source-provided seconds values and their qualifiers will be examined before use in Blender.
+
+### Relationship to the NNDC ENSDF archive
+
+LiveChart is a complementary distribution and comparison source, not a fully independent experimental dataset: both sources draw on ENSDF evaluations. The older source-recorded LiveChart extraction date and the newer archived ENSDF edition may account for some differences in coverage and values. Cross-source comparison and reconciliation remain pending.
+
+### File integrity
 
 SHA-256 of the original CSV:
 
