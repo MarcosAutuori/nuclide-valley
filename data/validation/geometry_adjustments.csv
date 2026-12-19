@@ -1,0 +1,496 @@
+nuclide,A,Z,original_half_life_s,final_half_life_s,geometry_height,method,anchors
+1H,1,1,stable,4.35e+17,0,stable_to_cutoff,
+2H,2,1,stable,4.35e+17,0,stable_to_cutoff,
+3He,3,2,stable,4.35e+17,0,stable_to_cutoff,
+4H,4,1,missing,4.41379141221e-05,55.3946862594,interior_xy_interpolation,"X:(3,1);(5,1) | Y:(4,0);(4,2)"
+4He,4,2,stable,4.35e+17,0,stable_to_cutoff,
+4Li,4,3,missing,8.608e-23,100,peripheral_convergence,"known:(5,3); outer:(4,3)"
+6n,6,0,missing,8.608e-23,100,peripheral_convergence,"known:(4,0); outer:(6,0)"
+6Li,6,3,stable,4.35e+17,0,stable_to_cutoff,
+7Li,7,3,stable,4.35e+17,0,stable_to_cutoff,
+9He,9,2,missing,1.34592384629e-11,71.8057760629,interior_x_interpolation,"X:(8,2);(10,2)"
+9Be,9,4,stable,4.35e+17,0,stable_to_cutoff,
+10Li,10,3,missing,0.00326093679476,50.6884853414,interior_xy_interpolation,"X:(9,3);(11,3) | Y:(10,2);(10,4)"
+10B,10,5,stable,4.35e+17,0,stable_to_cutoff,
+11B,11,5,stable,4.35e+17,0,stable_to_cutoff,
+12Li,12,3,missing,5.65132727773e-12,72.7549850829,interior_x_interpolation,"X:(11,3);(13,3)"
+12C,12,6,stable,4.35e+17,0,stable_to_cutoff,
+13Be,13,4,missing,2.77085937663e-07,60.9412816334,interior_xy_interpolation,"X:(12,4);(14,4) | Y:(13,3);(13,5)"
+13C,13,6,stable,4.35e+17,0,stable_to_cutoff,
+14N,14,7,stable,4.35e+17,0,stable_to_cutoff,
+15N,15,7,stable,4.35e+17,0,stable_to_cutoff,
+16O,16,8,stable,4.35e+17,0,stable_to_cutoff,
+17O,17,8,stable,4.35e+17,0,stable_to_cutoff,
+17Na,17,11,missing,8.608e-23,100,peripheral_convergence,"known:(18,11); outer:(17,11)"
+18B,18,5,missing,0.00385144128866,50.5064340302,interior_x_interpolation,"X:(17,5);(19,5)"
+18O,18,8,stable,4.35e+17,0,stable_to_cutoff,
+19F,19,9,stable,4.35e+17,0,stable_to_cutoff,
+20Ne,20,10,stable,4.35e+17,0,stable_to_cutoff,
+21Ne,21,10,stable,4.35e+17,0,stable_to_cutoff,
+22Ne,22,10,stable,4.35e+17,0,stable_to_cutoff,
+23Na,23,11,stable,4.35e+17,0,stable_to_cutoff,
+24Mg,24,12,stable,4.35e+17,0,stable_to_cutoff,
+25Mg,25,12,stable,4.35e+17,0,stable_to_cutoff,
+26Mg,26,12,stable,4.35e+17,0,stable_to_cutoff,
+27Al,27,13,stable,4.35e+17,0,stable_to_cutoff,
+28Si,28,14,stable,4.35e+17,0,stable_to_cutoff,
+29Si,29,14,stable,4.35e+17,0,stable_to_cutoff,
+30Si,30,14,stable,4.35e+17,0,stable_to_cutoff,
+30Cl,30,17,missing,1.45511727657e-05,56.608465277,interior_xy_interpolation,"X:(29,17);(31,17) | Y:(30,16);(30,18)"
+31F,31,9,missing,8.608e-23,100,peripheral_convergence,"known:(29,9); outer:(31,9)"
+31P,31,15,stable,4.35e+17,0,stable_to_cutoff,
+32S,32,16,stable,4.35e+17,0,stable_to_cutoff,
+33S,33,16,stable,4.35e+17,0,stable_to_cutoff,
+34S,34,16,stable,4.35e+17,0,stable_to_cutoff,
+35Cl,35,17,stable,4.35e+17,0,stable_to_cutoff,
+36S,36,16,stable,4.35e+17,0,stable_to_cutoff,
+36Ar,36,18,stable,4.35e+17,0,stable_to_cutoff,
+37Cl,37,17,stable,4.35e+17,0,stable_to_cutoff,
+38Mg,38,12,missing,1.76614928879e-09,66.4712280205,peripheral_convergence,"known:(37,12); outer:(40,12)"
+38Ar,38,18,stable,4.35e+17,0,stable_to_cutoff,
+39K,39,19,stable,4.35e+17,0,stable_to_cutoff,
+40Mg,40,12,missing,8.608e-23,100,peripheral_convergence,"known:(37,12); outer:(40,12)"
+40Ar,40,18,stable,4.35e+17,0,stable_to_cutoff,
+40Ca,40,20,stable,4.35e+17,0,stable_to_cutoff,
+41Al,41,13,missing,2.10237960416e-07,61.2432779011,interior_x_interpolation,"X:(40,13);(42,13)"
+41K,41,19,stable,4.35e+17,0,stable_to_cutoff,
+42Ca,42,20,stable,4.35e+17,0,stable_to_cutoff,
+43Ca,43,20,stable,4.35e+17,0,stable_to_cutoff,
+44Si,44,14,missing,8.608e-23,100,peripheral_convergence,"known:(43,14); outer:(44,14)"
+44Ca,44,20,stable,4.35e+17,0,stable_to_cutoff,
+45Sc,45,21,stable,4.35e+17,0,stable_to_cutoff,
+46P,46,15,missing,4.14921679356e-15,80.648942704,peripheral_convergence,"known:(45,15); outer:(47,15)"
+46Ca,46,20,stable,4.35e+17,0,stable_to_cutoff,
+46Ti,46,22,stable,4.35e+17,0,stable_to_cutoff,
+47P,47,15,missing,8.608e-23,100,peripheral_convergence,"known:(45,15); outer:(47,15)"
+47S,47,16,missing,5.99258342878e-09,65.1348583916,peripheral_convergence,"known:(46,16); outer:(49,16)"
+47Ti,47,22,stable,4.35e+17,0,stable_to_cutoff,
+48S,48,16,missing,7.18221123018e-16,82.5674291958,peripheral_convergence,"known:(46,16); outer:(49,16)"
+48Cl,48,17,missing,0.000131034346642,54.2044327383,interior_x_interpolation,"X:(47,17);(49,17)"
+48Ca,48,20,9.15170400e+26,4.35e+17,0,above_cutoff,
+48Ti,48,22,stable,4.35e+17,0,stable_to_cutoff,
+49S,49,16,missing,8.608e-23,100,peripheral_convergence,"known:(46,16); outer:(49,16)"
+49Ti,49,22,stable,4.35e+17,0,stable_to_cutoff,
+50Cl,50,17,missing,1.35498150418e-12,74.3171036182,peripheral_convergence,"known:(49,17); outer:(52,17)"
+50Ti,50,22,stable,4.35e+17,0,stable_to_cutoff,
+50V,50,23,8.362764000e+24,4.35e+17,0,above_cutoff,
+50Cr,50,24,4.10248800e+25,4.35e+17,0,above_cutoff,
+51Cl,51,17,missing,1.07998522156e-17,87.1585518091,peripheral_convergence,"known:(49,17); outer:(52,17)"
+51Ar,51,18,missing,0.00190985827188,51.273674889,interior_x_interpolation,"X:(50,18);(53,18)"
+51V,51,23,stable,4.35e+17,0,stable_to_cutoff,
+52Cl,52,17,missing,8.608e-23,100,peripheral_convergence,"known:(49,17); outer:(52,17)"
+52Ar,52,18,missing,3.44109303647e-05,55.6669926145,interior_x_interpolation,"X:(50,18);(53,18)"
+52Cr,52,24,stable,4.35e+17,0,stable_to_cutoff,
+53Cr,53,24,stable,4.35e+17,0,stable_to_cutoff,
+54Ar,54,18,missing,8.608e-23,100,peripheral_convergence,"known:(53,18); outer:(54,18)"
+54Cr,54,24,stable,4.35e+17,0,stable_to_cutoff,
+54Fe,54,26,stable,4.35e+17,0,stable_to_cutoff,
+55K,55,19,missing,9.70466283919e-07,59.5702066065,peripheral_convergence,"known:(54,19); outer:(59,19)"
+55Mn,55,25,stable,4.35e+17,0,stable_to_cutoff,
+56K,56,19,missing,9.41804808224e-11,69.6776549549,peripheral_convergence,"known:(54,19); outer:(59,19)"
+56Fe,56,26,stable,4.35e+17,0,stable_to_cutoff,
+57K,57,19,missing,9.13989812415e-15,79.7851033033,peripheral_convergence,"known:(54,19); outer:(59,19)"
+57Fe,57,26,stable,4.35e+17,0,stable_to_cutoff,
+58Ca,58,20,missing,3.21042019842e-12,73.3735402266,peripheral_convergence,"known:(57,20); outer:(60,20)"
+58Fe,58,26,stable,4.35e+17,0,stable_to_cutoff,
+58Ni,58,28,stable,4.35e+17,0,stable_to_cutoff,
+59K,59,19,missing,8.608e-23,100,peripheral_convergence,"known:(54,19); outer:(59,19)"
+59Ca,59,20,missing,1.66238675007e-17,86.6867701133,peripheral_convergence,"known:(57,20); outer:(60,20)"
+59Sc,59,21,missing,1.10436211324e-07,61.9474954711,peripheral_convergence,"known:(58,21); outer:(62,21)"
+59Co,59,27,stable,4.35e+17,0,stable_to_cutoff,
+60Ca,60,20,missing,8.608e-23,100,peripheral_convergence,"known:(57,20); outer:(60,20)"
+60Sc,60,21,missing,1.01634639764e-12,74.6316636474,peripheral_convergence,"known:(58,21); outer:(62,21)"
+60Ni,60,28,stable,4.35e+17,0,stable_to_cutoff,
+61Sc,61,21,missing,9.35345379574e-18,87.3158318237,peripheral_convergence,"known:(58,21); outer:(62,21)"
+61Ni,61,28,stable,4.35e+17,0,stable_to_cutoff,
+62Sc,62,21,missing,8.608e-23,100,peripheral_convergence,"known:(58,21); outer:(62,21)"
+62Ti,62,22,missing,2.68551918219e-09,66.0128290148,peripheral_convergence,"known:(61,22); outer:(64,22)"
+62Ni,62,28,stable,4.35e+17,0,stable_to_cutoff,
+63Ti,63,22,missing,4.80800885193e-16,83.0064145074,peripheral_convergence,"known:(61,22); outer:(64,22)"
+63Cu,63,29,stable,4.35e+17,0,stable_to_cutoff,
+64Ti,64,22,missing,8.608e-23,100,peripheral_convergence,"known:(61,22); outer:(64,22)"
+64Ni,64,28,stable,4.35e+17,0,stable_to_cutoff,
+64Zn,64,30,stable,4.35e+17,0,stable_to_cutoff,
+64Se,64,34,missing,0.0212471174516,48.6383994448,interior_x_interpolation,"X:(63,34);(65,34)"
+65V,65,23,missing,7.34846922835e-05,54.8370916154,interior_x_interpolation,"X:(64,23);(66,23)"
+65Cu,65,29,stable,4.35e+17,0,stable_to_cutoff,
+66Zn,66,30,stable,4.35e+17,0,stable_to_cutoff,
+67Cr,67,24,missing,0.00012596527017,54.2475883482,interior_xy_interpolation,"X:(66,24);(68,24) | Y:(67,23);(67,25)"
+67Zn,67,30,stable,4.35e+17,0,stable_to_cutoff,
+68Zn,68,30,stable,4.35e+17,0,stable_to_cutoff,
+69Cr,69,24,missing,4.72440472441e-07,60.3576250243,interior_x_interpolation,"X:(68,24);(70,24)"
+69Ga,69,31,stable,4.35e+17,0,stable_to_cutoff,
+70Zn,70,30,1.199188800e+26,4.35e+17,0,above_cutoff,
+70Ge,70,32,stable,4.35e+17,0,stable_to_cutoff,
+71Mn,71,25,missing,3.24242149923e-09,65.8066984917,peripheral_convergence,"known:(70,25); outer:(73,25)"
+71Ga,71,31,stable,4.35e+17,0,stable_to_cutoff,
+72Cr,72,24,missing,8.608e-23,100,peripheral_convergence,"known:(70,24); outer:(72,24)"
+72Mn,72,25,missing,5.28306390889e-16,82.9033492458,peripheral_convergence,"known:(70,25); outer:(73,25)"
+72Ge,72,32,stable,4.35e+17,0,stable_to_cutoff,
+73Mn,73,25,missing,8.608e-23,100,peripheral_convergence,"known:(70,25); outer:(73,25)"
+73Ge,73,32,stable,4.35e+17,0,stable_to_cutoff,
+74Ge,74,32,stable,4.35e+17,0,stable_to_cutoff,
+74Se,74,34,stable,4.35e+17,0,stable_to_cutoff,
+75As,75,33,stable,4.35e+17,0,stable_to_cutoff,
+76Fe,76,26,missing,8.608e-23,100,peripheral_convergence,"known:(75,26); outer:(76,26)"
+76Ge,76,32,6.0779937600e+28,4.35e+17,0,above_cutoff,
+76Se,76,34,stable,4.35e+17,0,stable_to_cutoff,
+77Se,77,34,stable,4.35e+17,0,stable_to_cutoff,
+77Zr,77,40,missing,8.608e-23,100,peripheral_convergence,"known:(78,40); outer:(77,40)"
+78Co,78,27,missing,8.608e-23,100,peripheral_convergence,"known:(77,27); outer:(78,27)"
+78Se,78,34,stable,4.35e+17,0,stable_to_cutoff,
+78Kr,78,36,stable,4.35e+17,0,stable_to_cutoff,
+79Br,79,35,stable,4.35e+17,0,stable_to_cutoff,
+80Se,80,34,stable,4.35e+17,0,stable_to_cutoff,
+80Kr,80,36,stable,4.35e+17,0,stable_to_cutoff,
+81Ni,81,28,missing,1.43733085961e-12,74.2525669229,peripheral_convergence,"known:(80,28); outer:(82,28)"
+81Br,81,35,stable,4.35e+17,0,stable_to_cutoff,
+81Mo,81,42,missing,8.608e-23,100,peripheral_convergence,"known:(83,42); outer:(81,42)"
+82Ni,82,28,missing,8.608e-23,100,peripheral_convergence,"known:(80,28); outer:(82,28)"
+82Se,82,34,3.029529600e+27,4.35e+17,0,above_cutoff,
+82Kr,82,36,stable,4.35e+17,0,stable_to_cutoff,
+82Mo,82,42,missing,7.18665429807e-13,75.0107603719,peripheral_convergence,"known:(83,42); outer:(81,42)"
+83Cu,83,29,missing,8.608e-23,100,peripheral_convergence,"known:(82,29); outer:(83,29)"
+83Kr,83,36,stable,4.35e+17,0,stable_to_cutoff,
+84Kr,84,36,stable,4.35e+17,0,stable_to_cutoff,
+84Sr,84,38,stable,4.35e+17,0,stable_to_cutoff,
+85Rb,85,37,stable,4.35e+17,0,stable_to_cutoff,
+86Kr,86,36,stable,4.35e+17,0,stable_to_cutoff,
+86Sr,86,38,stable,4.35e+17,0,stable_to_cutoff,
+86Ru,86,44,missing,6.24025146916e-05,55.0159036424,interior_x_interpolation,"X:(85,44);(88,44)"
+87Rb,87,37,1.5684127200e+18,4.35e+17,0,above_cutoff,
+87Sr,87,38,stable,4.35e+17,0,stable_to_cutoff,
+87Ru,87,44,missing,0.00865349742184,49.6209513488,interior_x_interpolation,"X:(85,44);(88,44)"
+88Sr,88,38,stable,4.35e+17,0,stable_to_cutoff,
+89Ge,89,32,missing,5.08173198821e-15,80.427185336,peripheral_convergence,"known:(88,32); outer:(90,32)"
+89As,89,33,missing,9.10957385783e-07,59.639425517,peripheral_convergence,"known:(88,33); outer:(92,33)"
+89Y,89,39,stable,4.35e+17,0,stable_to_cutoff,
+90Ge,90,32,missing,8.608e-23,100,peripheral_convergence,"known:(88,32); outer:(90,32)"
+90As,90,33,missing,4.14921679356e-12,73.0929503447,peripheral_convergence,"known:(88,33); outer:(92,33)"
+90Zr,90,40,stable,4.35e+17,0,stable_to_cutoff,
+90Pd,90,46,missing,8.608e-23,100,peripheral_convergence,"known:(92,46); outer:(90,46)"
+91As,91,33,missing,1.88987984166e-17,86.5464751723,peripheral_convergence,"known:(88,33); outer:(92,33)"
+91Zr,91,40,stable,4.35e+17,0,stable_to_cutoff,
+91Pd,91,46,missing,9.27793080379e-12,72.2127150093,peripheral_convergence,"known:(92,46); outer:(90,46)"
+92As,92,33,missing,8.608e-23,100,peripheral_convergence,"known:(88,33); outer:(92,33)"
+92Se,92,34,missing,0.0022195908669,51.1092771757,interior_x_interpolation,"X:(91,34);(94,34)"
+92Zr,92,40,stable,4.35e+17,0,stable_to_cutoff,
+92Mo,92,42,stable,4.35e+17,0,stable_to_cutoff,
+92Ag,92,47,missing,8.608e-23,100,peripheral_convergence,"known:(93,47); outer:(92,47)"
+93Se,93,34,missing,1.82466059867e-05,56.3609206484,interior_x_interpolation,"X:(91,34);(94,34)"
+93Nb,93,41,stable,4.35e+17,0,stable_to_cutoff,
+94Zr,94,40,stable,4.35e+17,0,stable_to_cutoff,
+94Mo,94,42,stable,4.35e+17,0,stable_to_cutoff,
+95Mo,95,42,stable,4.35e+17,0,stable_to_cutoff,
+96Zr,96,40,6.31152000e+26,4.35e+17,0,above_cutoff,
+96Mo,96,42,stable,4.35e+17,0,stable_to_cutoff,
+96Ru,96,44,stable,4.35e+17,0,stable_to_cutoff,
+96In,96,49,missing,8.608e-23,100,peripheral_convergence,"known:(97,49); outer:(96,49)"
+97Br,97,35,missing,1.34231195734e-10,69.2900512969,peripheral_convergence,"known:(96,35); outer:(101,35)"
+97Mo,97,42,stable,4.35e+17,0,stable_to_cutoff,
+98Br,98,35,missing,1.20120092722e-13,76.9675384726,peripheral_convergence,"known:(96,35); outer:(101,35)"
+98Mo,98,42,stable,4.35e+17,0,stable_to_cutoff,
+98Ru,98,44,stable,4.35e+17,0,stable_to_cutoff,
+99Ru,99,44,stable,4.35e+17,0,stable_to_cutoff,
+100Mo,100,42,2.2121877600e+26,4.35e+17,0,above_cutoff,
+100Ru,100,44,stable,4.35e+17,0,stable_to_cutoff,
+101Br,101,35,missing,8.608e-23,100,peripheral_convergence,"known:(96,35); outer:(101,35)"
+101Ru,101,44,stable,4.35e+17,0,stable_to_cutoff,
+102Kr,102,36,missing,8.608e-23,100,peripheral_convergence,"known:(101,36); outer:(102,36)"
+102Ru,102,44,stable,4.35e+17,0,stable_to_cutoff,
+102Pd,102,46,stable,4.35e+17,0,stable_to_cutoff,
+103Rh,103,45,stable,4.35e+17,0,stable_to_cutoff,
+104Rb,104,37,missing,3.57096815093e-09,65.701124891,peripheral_convergence,"known:(103,37); outer:(106,37)"
+104Ru,104,44,stable,4.35e+17,0,stable_to_cutoff,
+104Pd,104,46,stable,4.35e+17,0,stable_to_cutoff,
+105Rb,105,37,missing,5.54426675433e-16,82.8505624455,peripheral_convergence,"known:(103,37); outer:(106,37)"
+105Pd,105,46,stable,4.35e+17,0,stable_to_cutoff,
+106Rb,106,37,missing,8.608e-23,100,peripheral_convergence,"known:(103,37); outer:(106,37)"
+106Pd,106,46,stable,4.35e+17,0,stable_to_cutoff,
+106Cd,106,48,stable,4.35e+17,0,stable_to_cutoff,
+107Ag,107,47,stable,4.35e+17,0,stable_to_cutoff,
+108Sr,108,38,missing,8.608e-23,100,peripheral_convergence,"known:(107,38); outer:(108,38)"
+108Pd,108,46,stable,4.35e+17,0,stable_to_cutoff,
+108Cd,108,48,stable,4.35e+17,0,stable_to_cutoff,
+109Ag,109,47,stable,4.35e+17,0,stable_to_cutoff,
+110Y,110,39,missing,1.46696966567e-12,74.2302405183,peripheral_convergence,"known:(109,39); outer:(111,39)"
+110Pd,110,46,stable,4.35e+17,0,stable_to_cutoff,
+110Cd,110,48,stable,4.35e+17,0,stable_to_cutoff,
+111Y,111,39,missing,8.608e-23,100,peripheral_convergence,"known:(109,39); outer:(111,39)"
+111Cd,111,48,stable,4.35e+17,0,stable_to_cutoff,
+112Cd,112,48,stable,4.35e+17,0,stable_to_cutoff,
+112Sn,112,50,stable,4.35e+17,0,stable_to_cutoff,
+113Zr,113,40,missing,1.60698475413e-12,74.1305250366,peripheral_convergence,"known:(112,40); outer:(114,40)"
+113Cd,113,48,2.5372310400e+23,4.35e+17,0,above_cutoff,
+113In,113,49,stable,4.35e+17,0,stable_to_cutoff,
+114Zr,114,40,missing,8.608e-23,100,peripheral_convergence,"known:(112,40); outer:(114,40)"
+114Cd,114,48,stable,4.35e+17,0,stable_to_cutoff,
+114Sn,114,50,stable,4.35e+17,0,stable_to_cutoff,
+115In,115,49,1.3916901600e+22,4.35e+17,0,above_cutoff,
+115Sn,115,50,stable,4.35e+17,0,stable_to_cutoff,
+116Nb,116,41,missing,1.40706787327e-12,74.2758436682,peripheral_convergence,"known:(115,41); outer:(117,41)"
+116Cd,116,48,1.041400800e+27,4.35e+17,0,above_cutoff,
+116Sn,116,50,stable,4.35e+17,0,stable_to_cutoff,
+117Nb,117,41,missing,8.608e-23,100,peripheral_convergence,"known:(115,41); outer:(117,41)"
+117Sn,117,50,stable,4.35e+17,0,stable_to_cutoff,
+118Sn,118,50,stable,4.35e+17,0,stable_to_cutoff,
+119Mo,119,42,missing,8.608e-23,100,peripheral_convergence,"known:(118,42); outer:(119,42)"
+119Sn,119,50,stable,4.35e+17,0,stable_to_cutoff,
+120Sn,120,50,stable,4.35e+17,0,stable_to_cutoff,
+120Te,120,52,stable,4.35e+17,0,stable_to_cutoff,
+121Sb,121,51,stable,4.35e+17,0,stable_to_cutoff,
+122Tc,122,43,missing,8.608e-23,100,peripheral_convergence,"known:(121,43); outer:(122,43)"
+122Sn,122,50,stable,4.35e+17,0,stable_to_cutoff,
+122Te,122,52,stable,4.35e+17,0,stable_to_cutoff,
+122Ce,122,58,missing,2.04450483003,43.6431628121,interior_x_interpolation,"X:(121,58);(123,58)"
+123Sb,123,51,stable,4.35e+17,0,stable_to_cutoff,
+123Te,123,52,2.903299200e+24,4.35e+17,0,above_cutoff,
+124Sn,124,50,stable,4.35e+17,0,stable_to_cutoff,
+124Te,124,52,stable,4.35e+17,0,stable_to_cutoff,
+124Xe,124,54,5.04921600e+21,4.35e+17,0,above_cutoff,
+125Ru,125,44,missing,8.608e-23,100,peripheral_convergence,"known:(124,44); outer:(125,44)"
+125Te,125,52,stable,4.35e+17,0,stable_to_cutoff,
+126Te,126,52,stable,4.35e+17,0,stable_to_cutoff,
+126Xe,126,54,stable,4.35e+17,0,stable_to_cutoff,
+126Nd,126,60,missing,1.08166538264,44.3395613769,interior_x_interpolation,"X:(125,60);(127,60)"
+127I,127,53,stable,4.35e+17,0,stable_to_cutoff,
+128Rh,128,45,missing,8.608e-23,100,peripheral_convergence,"known:(127,45); outer:(128,45)"
+128Te,128,52,2.429935200e+32,4.35e+17,0,above_cutoff,
+128Xe,128,54,stable,4.35e+17,0,stable_to_cutoff,
+129Xe,129,54,stable,4.35e+17,0,stable_to_cutoff,
+130Pd,130,46,missing,1.63354828518e-12,74.112591595,peripheral_convergence,"known:(129,46); outer:(131,46)"
+130Te,130,52,2.493050400e+28,4.35e+17,0,above_cutoff,
+130Xe,130,54,stable,4.35e+17,0,stable_to_cutoff,
+130Ba,130,56,stable,4.35e+17,0,stable_to_cutoff,
+130Sm,130,62,missing,0.198239387976,46.195572479,interior_xy_interpolation,"X:(129,62);(131,62) | Y:(130,61);(130,63)"
+131Pd,131,46,missing,8.608e-23,100,peripheral_convergence,"known:(129,46); outer:(131,46)"
+131Xe,131,54,stable,4.35e+17,0,stable_to_cutoff,
+132Xe,132,54,stable,4.35e+17,0,stable_to_cutoff,
+132Ba,132,56,9.46728000e+28,4.35e+17,0,above_cutoff,
+132Eu,132,63,missing,0.0541090617056,47.6158974115,interior_x_interpolation,"X:(131,63);(134,63)"
+133Cs,133,55,stable,4.35e+17,0,stable_to_cutoff,
+134Xe,134,54,1.830340800e+30,4.35e+17,0,above_cutoff,
+134Ba,134,56,stable,4.35e+17,0,stable_to_cutoff,
+134Gd,134,64,missing,8.608e-23,100,peripheral_convergence,"known:(135,64); outer:(134,64)"
+135Ba,135,56,stable,4.35e+17,0,stable_to_cutoff,
+136Xe,136,54,6.8322204000e+28,4.35e+17,0,above_cutoff,
+136Ba,136,56,stable,4.35e+17,0,stable_to_cutoff,
+136Ce,136,58,stable,4.35e+17,0,stable_to_cutoff,
+137Ba,137,56,stable,4.35e+17,0,stable_to_cutoff,
+138Ba,138,56,stable,4.35e+17,0,stable_to_cutoff,
+138La,138,57,3.250432800e+18,4.35e+17,0,above_cutoff,
+138Ce,138,58,1.388534400e+24,4.35e+17,0,above_cutoff,
+139La,139,57,stable,4.35e+17,0,stable_to_cutoff,
+140Sn,140,50,missing,8.608e-23,100,peripheral_convergence,"known:(139,50); outer:(140,50)"
+140Ce,140,58,stable,4.35e+17,0,stable_to_cutoff,
+140Dy,140,66,missing,0.29349122648,45.7663790792,interior_xy_interpolation,"X:(139,66);(141,66) | Y:(140,65);(140,67)"
+141Pr,141,59,stable,4.35e+17,0,stable_to_cutoff,
+142Te,142,52,missing,0.00551710918749,50.1133000366,interior_xy_interpolation,"X:(141,52);(143,52) | Y:(142,51);(142,53)"
+142Ce,142,58,1.57788000e+24,4.35e+17,0,above_cutoff,
+142Nd,142,60,stable,4.35e+17,0,stable_to_cutoff,
+143Nd,143,60,stable,4.35e+17,0,stable_to_cutoff,
+143Ho,143,67,missing,0.529150262213,45.1216416338,interior_x_interpolation,"X:(142,67);(144,67)"
+143Er,143,68,missing,8.608e-23,100,peripheral_convergence,"known:(144,68); outer:(143,68)"
+144Te,144,52,missing,5.92626695315e-15,80.2590155075,peripheral_convergence,"known:(143,52); outer:(145,52)"
+144Nd,144,60,7.226690400e+22,4.35e+17,0,above_cutoff,
+144Sm,144,62,stable,4.35e+17,0,stable_to_cutoff,
+145Te,145,52,missing,8.608e-23,100,peripheral_convergence,"known:(143,52); outer:(145,52)"
+145Nd,145,60,stable,4.35e+17,0,stable_to_cutoff,
+145Tb,145,65,missing,16.0427967348,41.3897343244,interior_xy_interpolation,"X:(144,65);(146,65) | Y:(145,64);(145,66)"
+145Er,145,68,missing,0.00126819885061,51.7215280887,interior_xy_interpolation,"X:(144,68);(146,68) | Y:(145,67);(145,69)"
+146Nd,146,60,stable,4.35e+17,0,stable_to_cutoff,
+147I,147,53,missing,8.608e-23,100,peripheral_convergence,"known:(146,53); outer:(147,53)"
+147Sm,147,62,3.3861304800e+18,4.35e+17,0,above_cutoff,
+148Nd,148,60,stable,4.35e+17,0,stable_to_cutoff,
+148Sm,148,62,2.051244000e+23,4.35e+17,0,above_cutoff,
+148Yb,148,70,missing,8.608e-23,100,peripheral_convergence,"known:(149,70); outer:(148,70)"
+149Xe,149,54,missing,2.70495841003e-12,73.5609320789,peripheral_convergence,"known:(148,54); outer:(150,54)"
+149Sm,149,62,stable,4.35e+17,0,stable_to_cutoff,
+150Xe,150,54,missing,8.608e-23,100,peripheral_convergence,"known:(148,54); outer:(150,54)"
+150Nd,150,60,2.871741600e+26,4.35e+17,0,above_cutoff,
+150Sm,150,62,stable,4.35e+17,0,stable_to_cutoff,
+151Eu,151,63,5.36479200e+25,4.35e+17,0,above_cutoff,
+152Sm,152,62,stable,4.35e+17,0,stable_to_cutoff,
+152Gd,152,64,3.408220800e+21,4.35e+17,0,above_cutoff,
+153Eu,153,63,stable,4.35e+17,0,stable_to_cutoff,
+153Hf,153,72,missing,8.608e-23,100,peripheral_convergence,"known:(154,72); outer:(153,72)"
+154Sm,154,62,stable,4.35e+17,0,stable_to_cutoff,
+154Gd,154,64,stable,4.35e+17,0,stable_to_cutoff,
+154Lu,154,71,missing,0.47301638147,45.2443077149,interior_xy_interpolation,"X:(153,71);(155,71) | Y:(154,70);(154,72)"
+155Gd,155,64,stable,4.35e+17,0,stable_to_cutoff,
+156Gd,156,64,stable,4.35e+17,0,stable_to_cutoff,
+156Dy,156,66,stable,4.35e+17,0,stable_to_cutoff,
+157La,157,57,missing,8.608e-23,100,peripheral_convergence,"known:(156,57); outer:(157,57)"
+157Gd,157,64,stable,4.35e+17,0,stable_to_cutoff,
+158Gd,158,64,stable,4.35e+17,0,stable_to_cutoff,
+158Dy,158,66,stable,4.35e+17,0,stable_to_cutoff,
+159Tb,159,65,stable,4.35e+17,0,stable_to_cutoff,
+159Re,159,75,missing,8.608e-23,100,peripheral_convergence,"known:(160,75); outer:(159,75)"
+160Gd,160,64,stable,4.35e+17,0,stable_to_cutoff,
+160Dy,160,66,stable,4.35e+17,0,stable_to_cutoff,
+161Pr,161,59,missing,8.608e-23,100,peripheral_convergence,"known:(160,59); outer:(161,59)"
+161Dy,161,66,stable,4.35e+17,0,stable_to_cutoff,
+161Ta,161,73,missing,2.54030148051,43.4056600383,interior_xy_interpolation,"X:(160,73);(162,73) | Y:(161,72);(161,74)"
+162Dy,162,66,stable,4.35e+17,0,stable_to_cutoff,
+162Er,162,68,stable,4.35e+17,0,stable_to_cutoff,
+163Nd,163,60,missing,8.608e-23,100,peripheral_convergence,"known:(162,60); outer:(163,60)"
+163Dy,163,66,stable,4.35e+17,0,stable_to_cutoff,
+164Pm,164,61,missing,0.359165699921,45.5454929108,interior_x_interpolation,"X:(163,61);(165,61)"
+164Dy,164,66,stable,4.35e+17,0,stable_to_cutoff,
+164Er,164,68,stable,4.35e+17,0,stable_to_cutoff,
+164Ir,164,77,missing,8.608e-23,100,peripheral_convergence,"known:(165,77); outer:(164,77)"
+165Ho,165,67,stable,4.35e+17,0,stable_to_cutoff,
+166Er,166,68,stable,4.35e+17,0,stable_to_cutoff,
+167Er,167,68,stable,4.35e+17,0,stable_to_cutoff,
+168Sm,168,62,missing,8.608e-23,100,peripheral_convergence,"known:(167,62); outer:(168,62)"
+168Er,168,68,stable,4.35e+17,0,stable_to_cutoff,
+168Yb,168,70,stable,4.35e+17,0,stable_to_cutoff,
+169Tm,169,69,stable,4.35e+17,0,stable_to_cutoff,
+170Er,170,68,stable,4.35e+17,0,stable_to_cutoff,
+170Yb,170,70,stable,4.35e+17,0,stable_to_cutoff,
+171Gd,171,64,missing,5.9407743603e-12,72.7003487126,peripheral_convergence,"known:(170,64); outer:(172,64)"
+171Yb,171,70,stable,4.35e+17,0,stable_to_cutoff,
+172Gd,172,64,missing,8.608e-23,100,peripheral_convergence,"known:(170,64); outer:(172,64)"
+172Yb,172,70,stable,4.35e+17,0,stable_to_cutoff,
+173Tb,173,65,missing,8.08831255578e-12,72.3628102736,peripheral_convergence,"known:(172,65); outer:(174,65)"
+173Yb,173,70,stable,4.35e+17,0,stable_to_cutoff,
+174Tb,174,65,missing,8.608e-23,100,peripheral_convergence,"known:(172,65); outer:(174,65)"
+174Yb,174,70,stable,4.35e+17,0,stable_to_cutoff,
+174Hf,174,72,6.31152000e+22,4.35e+17,0,above_cutoff,
+175Dy,175,66,missing,3.71117232152e-15,80.7709845903,peripheral_convergence,"known:(174,66); outer:(176,66)"
+175Lu,175,71,stable,4.35e+17,0,stable_to_cutoff,
+176Dy,176,66,missing,8.608e-23,100,peripheral_convergence,"known:(174,66); outer:(176,66)"
+176Yb,176,70,stable,4.35e+17,0,stable_to_cutoff,
+176Lu,176,71,1.1865657600e+18,4.35e+17,0,above_cutoff,
+176Hf,176,72,stable,4.35e+17,0,stable_to_cutoff,
+176Au,176,79,missing,0.443730339839,45.3142184185,interior_xy_interpolation,"X:(175,79);(177,79) | Y:(176,78);(176,80)"
+177Ho,177,67,missing,3.71117232152e-15,80.7709845903,peripheral_convergence,"known:(176,67); outer:(178,67)"
+177Er,177,68,missing,1.6e-07,61.5419691806,interior_x_interpolation,"X:(176,68);(178,68)"
+177Hf,177,72,stable,4.35e+17,0,stable_to_cutoff,
+178Ho,178,67,missing,8.608e-23,100,peripheral_convergence,"known:(176,67); outer:(178,67)"
+178Hf,178,72,stable,4.35e+17,0,stable_to_cutoff,
+179Er,179,68,missing,3.71117232152e-15,80.7709845903,peripheral_convergence,"known:(178,68); outer:(180,68)"
+179Hf,179,72,stable,4.35e+17,0,stable_to_cutoff,
+180Er,180,68,missing,8.608e-23,100,peripheral_convergence,"known:(178,68); outer:(180,68)"
+180Hf,180,72,stable,4.35e+17,0,stable_to_cutoff,
+180W,180,74,5.68036800e+25,4.35e+17,0,above_cutoff,
+181Ta,181,73,stable,4.35e+17,0,stable_to_cutoff,
+182W,182,74,stable,4.35e+17,0,stable_to_cutoff,
+183W,183,74,2.114359200e+28,4.35e+17,0,above_cutoff,
+184W,184,74,stable,4.35e+17,0,stable_to_cutoff,
+184Os,184,76,1.767225600e+21,4.35e+17,0,above_cutoff,
+185Re,185,75,stable,4.35e+17,0,stable_to_cutoff,
+186Lu,186,71,missing,1.30130992224e-12,74.3613127871,peripheral_convergence,"known:(185,71); outer:(188,71)"
+186W,186,74,stable,4.35e+17,0,stable_to_cutoff,
+186Os,186,76,6.31152000e+22,4.35e+17,0,above_cutoff,
+187Lu,187,71,missing,1.05837969608e-17,87.1806563935,peripheral_convergence,"known:(185,71); outer:(188,71)"
+187Hf,187,72,missing,0.00219523051161,51.121348626,peripheral_convergence,"known:(186,72); outer:(191,72)"
+187Re,187,75,1.3664440800e+18,4.35e+17,0,above_cutoff,
+187Os,187,76,stable,4.35e+17,0,stable_to_cutoff,
+188Lu,188,71,missing,8.608e-23,100,peripheral_convergence,"known:(185,71); outer:(188,71)"
+188Hf,188,72,missing,3.08912628148e-08,63.3410114695,peripheral_convergence,"known:(186,72); outer:(191,72)"
+188Os,188,76,stable,4.35e+17,0,stable_to_cutoff,
+189Hf,189,72,missing,4.34701555598e-13,75.560674313,peripheral_convergence,"known:(186,72); outer:(191,72)"
+189Ta,189,73,missing,10.192153845,41.8859466956,interior_x_interpolation,"X:(188,73);(190,73)"
+189Os,189,76,stable,4.35e+17,0,stable_to_cutoff,
+190Hf,190,72,missing,6.11711614291e-18,87.7803371565,peripheral_convergence,"known:(186,72); outer:(191,72)"
+190Os,190,76,stable,4.35e+17,0,stable_to_cutoff,
+190Pt,190,78,1.5684127200e+19,4.35e+17,0,above_cutoff,
+191Hf,191,72,missing,8.608e-23,100,peripheral_convergence,"known:(186,72); outer:(191,72)"
+191Ta,191,73,missing,3.41467421579,43.0821023358,interior_x_interpolation,"X:(190,73);(192,73)"
+191W,191,74,missing,17.5809363095,41.289587404,interior_x_interpolation,"X:(190,74);(195,74)"
+191Ir,191,77,stable,4.35e+17,0,stable_to_cutoff,
+191Tl,191,81,missing,381.043296655,37.9248225899,interior_xy_interpolation,"X:(190,81);(192,81) | Y:(191,80);(191,82)"
+192W,192,74,missing,2.15631090236,43.5849231427,interior_xy_interpolation,"X:(190,74);(195,74) | Y:(192,73);(192,75)"
+192Os,192,76,stable,4.35e+17,0,stable_to_cutoff,
+192Pt,192,78,stable,4.35e+17,0,stable_to_cutoff,
+193Ta,193,73,missing,1.37613952781e-11,71.7814911493,peripheral_convergence,"known:(192,73); outer:(194,73)"
+193W,193,74,missing,0.00167718508505,51.4157782923,interior_x_interpolation,"X:(190,74);(195,74)"
+193Re,193,75,missing,8.94427191,42.0288077851,interior_x_interpolation,"X:(192,75);(194,75)"
+193Ir,193,77,stable,4.35e+17,0,stable_to_cutoff,
+193Pb,193,82,missing,324.678932949,38.0999206633,interior_xy_interpolation,"X:(192,82);(194,82) | Y:(193,81);(193,83)"
+194Ta,194,73,missing,8.608e-23,100,peripheral_convergence,"known:(192,73); outer:(194,73)"
+194W,194,74,missing,1.63813800886e-05,56.4788737365,interior_x_interpolation,"X:(190,74);(195,74)"
+194Pt,194,78,stable,4.35e+17,0,stable_to_cutoff,
+195Pt,195,78,stable,4.35e+17,0,stable_to_cutoff,
+196Pt,196,78,stable,4.35e+17,0,stable_to_cutoff,
+196Hg,196,80,stable,4.35e+17,0,stable_to_cutoff,
+197Au,197,79,stable,4.35e+17,0,stable_to_cutoff,
+198Os,198,76,missing,0.181080762234,46.2946003938,interior_xy_interpolation,"X:(197,76);(199,76) | Y:(198,75);(198,77)"
+198Pt,198,78,stable,4.35e+17,0,stable_to_cutoff,
+198Hg,198,80,stable,4.35e+17,0,stable_to_cutoff,
+199Hg,199,80,stable,4.35e+17,0,stable_to_cutoff,
+200Hg,200,80,stable,4.35e+17,0,stable_to_cutoff,
+201Os,201,76,missing,1.45792411557e-07,61.6436855897,peripheral_convergence,"known:(200,76); outer:(203,76)"
+201Hg,201,80,stable,4.35e+17,0,stable_to_cutoff,
+202Os,202,76,missing,3.54257121125e-15,80.8218427948,peripheral_convergence,"known:(200,76); outer:(203,76)"
+202Hg,202,80,stable,4.35e+17,0,stable_to_cutoff,
+203Os,203,76,missing,8.608e-23,100,peripheral_convergence,"known:(200,76); outer:(203,76)"
+203Ir,203,77,missing,0.00144222051019,51.5808750232,interior_x_interpolation,"X:(202,77);(204,77)"
+203Tl,203,81,stable,4.35e+17,0,stable_to_cutoff,
+204Hg,204,80,stable,4.35e+17,0,stable_to_cutoff,
+204Pb,204,82,4.41806400e+24,4.35e+17,0,above_cutoff,
+205Ir,205,77,missing,8.608e-23,100,peripheral_convergence,"known:(204,77); outer:(205,77)"
+205Pt,205,78,missing,1.75127151225e-05,56.4058249312,peripheral_convergence,"known:(204,78); outer:(208,78)"
+205Tl,205,81,stable,4.35e+17,0,stable_to_cutoff,
+206Pt,206,78,missing,2.97762321324e-11,70.9372166208,peripheral_convergence,"known:(204,78); outer:(208,78)"
+206Pb,206,82,stable,4.35e+17,0,stable_to_cutoff,
+207Pt,207,78,missing,5.06274437628e-17,85.4686083104,peripheral_convergence,"known:(204,78); outer:(208,78)"
+207Pb,207,82,stable,4.35e+17,0,stable_to_cutoff,
+208Pt,208,78,missing,8.608e-23,100,peripheral_convergence,"known:(204,78); outer:(208,78)"
+208Au,208,79,missing,3e-07,60.854370672,interior_x_interpolation,"X:(207,79);(209,79)"
+208Pb,208,82,stable,4.35e+17,0,stable_to_cutoff,
+209Bi,209,83,6.343077600e+26,4.35e+17,0,above_cutoff,
+210Hg,210,80,missing,0.00398712547575,50.4685618315,interior_xy_interpolation,"X:(209,80);(211,80) | Y:(210,79);(210,81)"
+212Hg,212,80,missing,2.33710086117e-10,68.6834965376,peripheral_convergence,"known:(211,80); outer:(216,80)"
+213Hg,213,80,missing,1.82068014509e-13,76.5126224032,peripheral_convergence,"known:(211,80); outer:(216,80)"
+214Hg,214,80,missing,1.418371045e-16,84.3417482688,peripheral_convergence,"known:(211,80); outer:(216,80)"
+215Hg,215,80,missing,1.10495873024e-19,92.1708741344,peripheral_convergence,"known:(211,80); outer:(216,80)"
+216Hg,216,80,missing,8.608e-23,100,peripheral_convergence,"known:(211,80); outer:(216,80)"
+217Tl,217,81,missing,8.608e-23,100,peripheral_convergence,"known:(216,81); outer:(217,81)"
+219Pb,219,82,missing,3.59332714904e-11,70.7316255814,peripheral_convergence,"known:(218,82); outer:(220,82)"
+220Pb,220,82,missing,8.608e-23,100,peripheral_convergence,"known:(218,82); outer:(220,82)"
+220Po,220,84,missing,110.081571129,39.283036664,interior_xy_interpolation,"X:(219,84);(221,84) | Y:(220,83);(220,85)"
+222Bi,222,83,missing,3e-07,60.854370672,interior_x_interpolation,"X:(221,83);(223,83)"
+224Bi,224,83,missing,8.608e-23,100,peripheral_convergence,"known:(223,83); outer:(224,83)"
+224Po,224,84,missing,3e-07,60.854370672,interior_x_interpolation,"X:(223,84);(225,84)"
+229At,229,85,missing,8.608e-23,100,peripheral_convergence,"known:(228,85); outer:(229,85)"
+231Rn,231,86,missing,8.608e-23,100,peripheral_convergence,"known:(229,86); outer:(231,86)"
+232Th,232,90,4.418064000e+17,4.35e+17,0,above_cutoff,
+235Cm,235,96,missing,147.051011557,38.9663060951,interior_x_interpolation,"X:(234,96);(236,96)"
+236Cf,236,98,missing,8.608e-23,100,peripheral_convergence,"known:(237,98); outer:(236,98)"
+237Cm,237,96,missing,928.508591503,36.95057409,interior_xy_interpolation,"X:(236,96);(238,96) | Y:(237,95);(237,98)"
+239Bk,239,97,missing,342.470743175,38.0415648119,interior_xy_interpolation,"X:(238,97);(240,97) | Y:(239,96);(239,98)"
+241U,241,92,missing,7153.04690324,34.7172616536,interior_x_interpolation,"X:(240,92);(242,92)"
+243U,243,92,missing,11.8880300899,41.7175892996,peripheral_convergence,"known:(242,92); outer:(255,92)"
+244U,244,92,missing,0.140203630375,46.5744568579,peripheral_convergence,"known:(242,92); outer:(255,92)"
+245U,245,92,missing,0.00165351684188,51.4313244163,peripheral_convergence,"known:(242,92); outer:(255,92)"
+245Np,245,93,missing,0.129598857639,46.660489603,peripheral_convergence,"known:(244,93); outer:(252,93)"
+246U,246,92,missing,1.95010495738e-05,56.2881919747,peripheral_convergence,"known:(242,92); outer:(255,92)"
+247U,247,92,missing,2.29989150911e-07,61.1450595331,peripheral_convergence,"known:(242,92); outer:(255,92)"
+247Es,247,99,missing,688.652133613,37.2774615052,interior_xy_interpolation,"X:(246,99);(248,99) | Y:(247,98);(247,100)"
+248U,248,92,missing,2.71241859759e-09,66.0019270914,peripheral_convergence,"known:(242,92); outer:(255,92)"
+248Np,248,93,missing,1.08753813726e-10,69.5202797732,peripheral_convergence,"known:(244,93); outer:(252,93)"
+248Pu,248,94,missing,0.662235002041,44.8762403411,peripheral_convergence,"known:(247,94); outer:(252,94)"
+248Am,248,95,missing,0.0125569371575,49.2137033786,peripheral_convergence,"known:(247,95); outer:(252,95)"
+249U,249,92,missing,3.19893987149e-11,70.8587946498,peripheral_convergence,"known:(242,92); outer:(255,92)"
+249Np,249,93,missing,1.02579112248e-13,77.1402098299,peripheral_convergence,"known:(244,93); outer:(252,93)"
+249Pu,249,94,missing,2.23606623189e-06,58.6571802558,peripheral_convergence,"known:(247,94); outer:(252,94)"
+249Am,249,95,missing,1.14258457085e-07,61.9102775339,peripheral_convergence,"known:(247,95); outer:(252,95)"
+250U,250,92,missing,3.7727275246e-13,75.7156622082,peripheral_convergence,"known:(242,92); outer:(255,92)"
+251U,251,92,missing,4.44943435848e-15,80.5725297665,peripheral_convergence,"known:(242,92); outer:(255,92)"
+251Np,251,93,missing,9.12615451668e-20,92.3800699433,peripheral_convergence,"known:(244,93); outer:(252,93)"
+251Pu,251,94,missing,2.54935154257e-17,86.2190600853,peripheral_convergence,"known:(247,94); outer:(252,94)"
+251Am,251,95,missing,9.46014131552e-18,87.3034258446,peripheral_convergence,"known:(247,95); outer:(252,95)"
+252U,252,92,missing,5.24752078736e-17,85.4293973249,peripheral_convergence,"known:(242,92); outer:(255,92)"
+252Np,252,93,missing,8.608e-23,100,peripheral_convergence,"known:(244,93); outer:(252,93)"
+252Pu,252,94,missing,8.608e-23,100,peripheral_convergence,"known:(247,94); outer:(252,94)"
+252Am,252,95,missing,8.608e-23,100,peripheral_convergence,"known:(247,95); outer:(252,95)"
+252Bk,252,97,missing,73446.8278692,32.1696783059,interior_xy_interpolation,"X:(251,97);(253,97) | Y:(252,96);(252,98)"
+253U,253,92,missing,6.18875843427e-19,90.2862648833,peripheral_convergence,"known:(242,92); outer:(255,92)"
+254U,254,92,missing,7.29882405612e-21,95.1431324416,peripheral_convergence,"known:(242,92); outer:(255,92)"
+255U,255,92,missing,8.608e-23,100,peripheral_convergence,"known:(242,92); outer:(255,92)"
+263Bh,263,107,missing,0.21184900283,46.1229430818,interior_x_interpolation,"X:(262,107);(264,107)"
+263Hs,263,108,missing,8.608e-23,100,peripheral_convergence,"known:(264,108); outer:(263,108)"
+271Hs,271,108,missing,0.687991876384,44.8345031076,interior_xy_interpolation,"X:(270,108);(273,108) | Y:(271,107);(271,110)"
+294Lv,294,116,missing,8.608e-23,100,peripheral_convergence,"known:(293,116); outer:(294,116)"

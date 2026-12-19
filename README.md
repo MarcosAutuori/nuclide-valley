@@ -208,8 +208,8 @@ The following approved rules are applied to the geometry-ready dataset without c
 - Only interpret energy-valued half-life fields as total level widths (Gamma) in the sense of the [ENSDF format manual](https://www.nndc.bnl.gov/ensdf/ensdf-manual.pdf). For a positive total width, estimate the equivalent half-life as `T = hbar * ln(2) / Gamma`. With Gamma in MeV, `T(s) ≈ 4.562e-22 / Gamma(MeV)`, as described in the [NUBASE2012 evaluation, section 2.3](https://amdc.impcas.ac.cn/nubase/nubase2012/Nubase2012-v3.pdf).
 - Preserve reported time and width fields unchanged; store derived times separately and identify them as width-derived. Do not apply this equation to unrelated energies or partial widths. Eight of the 34 width records have upper-limit qualifiers; their time equivalents are lower bounds. Invert inequality direction when converting width bounds to time bounds.
 - Preserve time limits and approximations as qualifiers. For visualization only, use the numerical bound or approximation as a proxy. A lower time bound corresponds to an upper height bound under the decreasing height function, and vice versa. It is not an exact measured height.
-- Stable nuclides have zero height. Missing, unknown or unparsed half-lives have no assigned height; do not equate missing data with stability or maximum instability.
-- Retain the candidate ground-state flags. No heights are calculated in the canonical dataset; height transformation parameters remain to be finalized.
+- Stable nuclides have zero height. Missing, unknown or unparsed half-lives have no scientifically assigned height; geometric substitutes are generated only in the final modeling dataset.
+- Retain the candidate ground-state flags. No heights are calculated in the canonical dataset. The final modeling dataset uses the transformation defined below.
 
 ### Canonical dataset
 
@@ -259,11 +259,43 @@ A companion file, [`nuclides_only_seconds_symbols.csv`](data/processed/nuclides_
 
 The new implementation will reuse the decreasing, normalized logarithmic function from the previous project, rather than the simple reciprocal function 1/T.
 
-Proposed formula: H = 100 × ln(Tmax/T) / ln(Tmax/Tmin), clamped to the interval [0, 100]. Stable nuclides are assigned H = 0. T is the half-life in seconds. The provisional parameters are Tmax = 4.35e17 s and Tmin = 1.3e-21 s; they will be validated after the updated data have been collected.
+Formula: H = 100 × ln(Tmax/T) / ln(Tmax/Tmin), clamped to [0, 100]. T is the half-life in seconds. The selected parameters are Tmax = 4.35e17 s (age-of-the-Universe cutoff) and Tmin = 8.608e-23 s (minimum numeric value in the canonical dataset). Stable nuclides and values above the upper cutoff have height zero.
+
+## Final Geometry Input
+
+The file [`nuclides_only_seconds_symbols_final.csv`](data/processed/nuclides_only_seconds_symbols_final.csv) has the four columns `nuclide,A,Z,half_life_s`, containing only positive numeric seconds, and preserves all 3,398 nuclides. It is a **geometry-only** dataset, NOT a scientific half-life reference.
+
+- Replace 243 stable entries and cap 39 numeric entries above 4.35e17 s at 4.35e17 s.
+- For the 213 missing entries, work in the normalized height space using known (non-missing) heights only as anchors.
+- Classify a missing point as interior if it is bracketed by known points along X (constant Z) or Y (constant A). For 33 points bracketed only along X, use linear interpolation on X. For 24 points bracketed in both axes, interpolate separately in X and Y and average using inverse bracket lengths as weights.
+- For the remaining 156 peripheral points, at fixed Z, linearly converge from the outermost known point to height 100 at the outermost retained nuclide in that direction. The convergence rule is an explicit implementation for this dataset, not an experimentally determined value.
+- For a geometric height H, convert back to an equivalent time using the inverse function: T = Tmax × exp(-H × ln(Tmax/Tmin)/100). Store synthetic times with up to 12 significant digits; the bounds are stored exactly.
+- Do not propagate imputed values as interpolation anchors. The 213 substituted times are artificial modeling proxies, not estimated physical half-lives.
+
+| Result | Records |
+| --- | ---: |
+| Unchanged numeric values | 2,903 |
+| Stable replaced by cutoff | 243 |
+| Above-cutoff values replaced by cutoff | 39 |
+| Interior interpolation | 57 |
+| Peripheral convergence | 156 |
+| **Total** | **3,398** |
+
+The resulting file has 282 entries at the upper time cutoff (height zero), 78 at the minimum time (height 100) and no missing values.
+
+[Geometry adjustment audit](data/validation/geometry_adjustments.csv) documents all 495 modified rows, including the original value, resulting equivalent time, height, method and anchors. [Python script](scripts/build_final_dataset.py) reproduces the final CSV and audit:
+
+```bash
+python scripts/build_final_dataset.py
+```
+
+SHA-256 of the final CSV: `993684b22921860d6ea444d06b79e54702e0dbf269962028994a28b238a54236`
+
+The original and canonical data remain unchanged.
 
 ## Status
 
-Initial ENSDF data extraction is complete. The original ENSDF archive, processed CSV, original IAEA LiveChart export and extraction methodology are available. The initial consistency audit and canonical ENSDF dataset are complete. Height parameter selection and Blender script implementation remain pending.
+Initial ENSDF data extraction is complete. The original ENSDF archive, processed CSV, original IAEA LiveChart export and extraction methodology are available. The initial consistency audit and canonical ENSDF dataset are complete. The height parameters and final geometry input are complete. Blender mesh construction remains pending.
 
 ## Project Language
 
