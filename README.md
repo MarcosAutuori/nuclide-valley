@@ -307,6 +307,12 @@ python scripts/build_blender_dataset.py
 
 SHA-256: `518f50a9f05c5b3bcff470a09429d3cd1aa8634d8e2c2c1c9bae57d67234b792`
 
+### Blender filter 01
+
+[`nuclides_blender_filt_01.csv`](data/processed/nuclides_blender_filt_01.csv) matches the intended modeling scope of `nuclideos_script_01.blend`: retain the free neutron (`1n`) but exclude multi-neutron systems with Z = 0 and A > 1. Applied to the full Blender input, this removes only `4n` and `6n`, leaving 3,396 rows. All remaining coordinates and heights are unchanged; the source dataset and full Blender input remain intact.
+
+SHA-256: `afa04ebdb7e8d1ad778573bcbff4e0464c4c22a8ebb3ff13eab6f4a4fb6f56d5`
+
 ## Status
 
 Initial ENSDF data extraction is complete. The original ENSDF archive, processed CSV, original IAEA LiveChart export and extraction methodology are available. The initial consistency audit and canonical ENSDF dataset are complete. The height parameters, final geometry input and Blender height CSV are complete. Blender mesh construction remains pending.
