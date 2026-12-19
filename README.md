@@ -253,6 +253,8 @@ All records retain their original ground-state status. No height has been calcul
 
 SHA-256: `054c9d37b40016915ca00aa7d0f05384686a50a0d253e3bc817906087d40870f`
 
+A companion file, [`nuclides_only_seconds_symbols.csv`](data/processed/nuclides_only_seconds_symbols.csv), replaces the mass-number column with a nuclide identifier formed by concatenating the mass number and element symbol (for example, `12C`). Its columns are `Nuclide,Z,Half_life_s`. All 3,398 records, ordering, atomic numbers and half-life values are unchanged from the minimal input.
+
 ## Half-Life Transformation
 
 The new implementation will reuse the decreasing, normalized logarithmic function from the previous project, rather than the simple reciprocal function 1/T.
