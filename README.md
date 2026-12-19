@@ -201,15 +201,51 @@ The project uses the ENSDF archive dated 2026-12-07 as the authoritative source 
 - No additional cross-source comparison of decay modes or uncertainties is required for the valley.
 - Preserve both raw files and the existing comparison report.
 
-### Proposed treatment of energy widths and time limits (pending approval)
+### Treatment of energy widths and time limits
 
-The following rules are proposed for the geometry-ready dataset, not for changes to the original data:
+The following approved rules are applied to the geometry-ready dataset without changing the original data:
 
 - Only interpret energy-valued half-life fields as total level widths (Gamma) in the sense of the [ENSDF format manual](https://www.nndc.bnl.gov/ensdf/ensdf-manual.pdf). For a positive total width, estimate the equivalent half-life as `T = hbar * ln(2) / Gamma`. With Gamma in MeV, `T(s) ≈ 4.562e-22 / Gamma(MeV)`, as described in the [NUBASE2012 evaluation, section 2.3](https://amdc.impcas.ac.cn/nubase/nubase2012/Nubase2012-v3.pdf).
 - Preserve reported time and width fields unchanged; store derived times separately and identify them as width-derived. Do not apply this equation to unrelated energies or partial widths. Eight of the 34 width records have upper-limit qualifiers; their time equivalents are lower bounds. Invert inequality direction when converting width bounds to time bounds.
-- Preserve time limits and approximations as qualifiers. For visualization only, use the numerical bound or approximation as a proxy if approved. A lower time bound corresponds to an upper height bound under the decreasing height function, and vice versa. It is not an exact measured height.
+- Preserve time limits and approximations as qualifiers. For visualization only, use the numerical bound or approximation as a proxy. A lower time bound corresponds to an upper height bound under the decreasing height function, and vice versa. It is not an exact measured height.
 - Stable nuclides have zero height. Missing, unknown or unparsed half-lives have no assigned height; do not equate missing data with stability or maximum instability.
-- Retain the candidate ground-state flags. Compute no heights until the rules and height transformation parameters are confirmed.
+- Retain the candidate ground-state flags. No heights are calculated in the canonical dataset; height transformation parameters remain to be finalized.
+
+### Canonical dataset
+
+[canonical_nuclides.csv](data/processed/canonical_nuclides.csv) is generated from the ENSDF-derived CSV using [build_canonical_dataset.py](scripts/build_canonical_dataset.py). The 15 original columns are preserved verbatim, and seven fields are appended:
+
+| Column | Purpose |
+| --- | --- |
+| Canonical_source | Selected source snapshot |
+| Energy_width_MeV | Original total level width normalized to MeV |
+| Width_derived_half_life_s | Estimated half-life or bound derived from width, using 4.562e-22 MeV s and four significant digits |
+| Model_half_life_s | Reported or width-derived time available to the model |
+| Model_half_life_relation | Source qualifier or reversed width qualifier |
+| Model_half_life_method | Reported time, derived from total width, stable, or unavailable |
+| Geometry_status | Time value, time bound, approximation, stable zero height, or no height |
+
+Reproduce the file from the repository root:
+
+```bash
+python scripts/build_canonical_dataset.py
+```
+
+| Method | Records |
+| --- | ---: |
+| Reported time or bound | 2,908 |
+| Width-derived equivalent time or bound | 34 |
+| Stable (zero height) | 243 |
+| Unavailable (no assigned height) | 213 |
+| **Total** | **3,398** |
+
+The 2,942 usable numeric time values and bounds span 8.608e-23 to 2.429935200e+32 seconds. Geometry statuses: 2,814 unqualified time values (including 26 width-derived estimates), 98 lower time bounds, 17 upper time bounds, 13 approximate times, 243 stable records and 213 records without available heights. Width conversion reverses eight upper-width limits into lower-time bounds. Unqualified values are not necessarily exact measurements.
+
+SHA-256 of the canonical CSV:
+
+`427034b3fb16ab7b63e93a019c18d7c6cf0dba445b16dcd0dc55982ca88b4242`
+
+All records retain their original ground-state status. No height has been calculated, no missing value is imputed, and the older LiveChart export is not used to populate the canonical dataset.
 
 ## Half-Life Transformation
 
@@ -219,7 +255,7 @@ Proposed formula: H = 100 × ln(Tmax/T) / ln(Tmax/Tmin), clamped to the interval
 
 ## Status
 
-Initial ENSDF data extraction is complete. The original ENSDF archive, processed CSV, original IAEA LiveChart export and extraction methodology are available. An initial cross-source consistency audit is complete; scientific reconciliation and Blender script implementation remain pending.
+Initial ENSDF data extraction is complete. The original ENSDF archive, processed CSV, original IAEA LiveChart export and extraction methodology are available. The initial consistency audit and canonical ENSDF dataset are complete. Height parameter selection and Blender script implementation remain pending.
 
 ## Project Language
 
