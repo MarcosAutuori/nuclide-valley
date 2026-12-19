@@ -31,6 +31,100 @@ Initial sources: [IAEA LiveChart](https://nds.iaea.org/relnsd/v1/data?fields=gro
 - Missing data: empty fields.
 - Column names: English.
 
+## ENSDF Data Collection and Conversion
+
+Source: [NNDC Evaluated Nuclear Structure Data File (ENSDF) archival datasets](https://www.nndc.bnl.gov/ensarchivals/).
+
+| File | Repository path |
+| --- | --- |
+| Original archive | `data/raw/ensdf_261207.zip` (pending upload) |
+| Processed dataset | [`data/processed/ensdf_nuclides.csv`](data/processed/ensdf_nuclides.csv) |
+
+The original ZIP is preserved without modification locally. The filename identifies the 2026-12-07 archive edition. The processed CSV contains one selected record per nuclide, rather than all nuclear levels or reaction datasets.
+
+### Extraction procedure
+
+1. Read the 300 ENSDF files (`ensdf.001` through `ensdf.300`) directly from the ZIP using Python's standard library. Decode records as Latin-1 and interpret them as fixed-width records.
+2. Select dataset headers containing `ADOPTED LEVELS`. Of 3,446 selected datasets, exclude 48 explicitly marked `UNOBSERVED` or `NOT OBSERVED` in their header.
+3. Parse the nuclide identifier into mass number (`A`), atomic number (`Z`) and element symbol. Calculate neutron number as `N = A - Z`. Represent the free neutron with Z = 0 and symbol `n`.
+4. Extract the first structured level record (L) of each retained dataset. Read the level energy from columns 10–19, spin/parity from columns 22–39, half-life or width from columns 40–49 and its uncertainty or qualifier from columns 50–55 (one-based column numbering). Read the ENSDF record date from columns 75–80 of the dataset header.
+5. Classify the selected level as `ground_state` if its energy is explicitly numeric zero, `uncertain_ground_state` if the energy is nonzero, not explicitly numeric zero or the level has an uncertainty marker in column 80, and `missing_level` if no level record exists. The first level is therefore a ground-state candidate, not necessarily a confirmed ground state.
+6. Read structured decay-mode entries beginning with % from the selected level's continuation records, split at the ENSDF dollar-sign separator, remove duplicate entries and join the retained entries with ` | `. No decay modes are inferred from free-text comments.
+7. Convert recognized positive time values to seconds using decimal arithmetic. Preserve raw values and qualifiers separately. Write numeric results with up to 15 significant digits; do not infer missing units or convert energy widths into half-lives.
+8. Sort by A and then Z and export the 15-column UTF-8 CSV with a comma field separator and a period decimal separator.
+
+### Half-life conversion
+
+For a numeric half-life expressed in a recognized time unit:
+
+`Half_life_s = reported numerical value × unit conversion factor`
+
+| ENSDF unit | Seconds per unit |
+| --- | ---: |
+| AS (attosecond) | 1e-18 |
+| FS (femtosecond) | 1e-15 |
+| PS (picosecond) | 1e-12 |
+| NS (nanosecond) | 1e-9 |
+| US (microsecond) | 1e-6 |
+| MS (millisecond) | 1e-3 |
+| S (second) | 1 |
+| M or MIN (minute) | 60 |
+| H (hour) | 3600 |
+| D (day) | 86400 |
+| Y (Julian year, 365.25 days) | 31557600 |
+
+Example: `2.5 MS` becomes `0.0025` seconds.
+
+For stable nuclides, unknown or missing half-lives, unparsed values and energy widths (EV, KEV, MEV or GEV), leave `Half_life_s` empty. Preserve the source value in `Half_life_raw`. Limits and approximate values remain distinguishable through `Half_life_relation`: LT = <, LE = <=, GT = >, GE = >=, AP and CA = ~, SY = systematics. The converted value of a limit is a bound, not an exact measured half-life. The original uncertainty field is retained without conversion.
+
+### CSV columns
+
+| Column | Description |
+| --- | --- |
+| A | Mass number |
+| Z | Atomic number |
+| N | Neutron number |
+| Symbol | Element symbol (n for the neutron) |
+| Ground_state_status | Classification of the selected level |
+| Level_energy_raw | Original level energy field |
+| Spin_parity | Original spin/parity field |
+| Half_life_raw | Original half-life, stability label or energy width |
+| Half_life_uncertainty_raw | Original uncertainty or qualifier |
+| Half_life_relation | Parsed limit, approximation or systematics qualifier |
+| Half_life_unit | Parsed unit, when recognizable syntactically |
+| Half_life_s | Numeric time value or bound in seconds |
+| Half_life_status | Classification of the source half-life field |
+| Decay_modes_raw | Structured decay-mode entries |
+| ENSDF_record_date | Original dataset record date |
+
+### Extraction results and validation
+
+The CSV contains 3,398 records, covering Z = 0 through 118, with no duplicate (A, Z) pairs. Every row satisfies A = Z + N.
+
+| Half-life status | Records |
+| --- | ---: |
+| Numeric half-life or bound | 2,908 |
+| Stable | 243 |
+| Energy width | 34 |
+| Missing | 211 |
+| Unknown | 1 |
+| Missing unit or unparsed | 1 |
+| **Total** | **3,398** |
+
+Selected levels: 3,284 classified as ground states, 113 as uncertain ground states and one missing level. The conversion was checked for positive numeric times and consistent status fields. Coverage does not imply that all known nuclides or all reported states are present. Independent validation against other nuclear data sources remains pending.
+
+### File integrity
+
+SHA-256 of the original ZIP:
+
+`0bbfbf7f268f238fdb7561ba0c94b85665b91e44a74e8af51dc67901943bb655`
+
+SHA-256 of the processed CSV:
+
+`f3efb0b411d327be062231ea72c5c4813674f061ec15ea0cb67241bbb6864408`
+
+The original archive is not yet checked into the repository because the upload connector rejected its size. The CSV contains extracted nuclear data only; no topographic heights have been calculated.
+
 ## Half-Life Transformation
 
 The new implementation will reuse the decreasing, normalized logarithmic function from the previous project, rather than the simple reciprocal function 1/T.
@@ -39,7 +133,7 @@ Proposed formula: H = 100 × ln(Tmax/T) / ln(Tmax/Tmin), clamped to the interval
 
 ## Status
 
-Initial repository. Data collection, validation, and script implementation have not yet been carried out.
+Initial ENSDF data extraction is complete. The processed CSV and extraction methodology are available. Upload of the original archive, independent data validation and Blender script implementation remain pending.
 
 ## Project Language
 
