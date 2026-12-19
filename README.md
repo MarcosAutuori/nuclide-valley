@@ -78,7 +78,7 @@ The CSV also retains atomic masses, abundance, binding energy and other nuclear 
 
 ### Relationship to the NNDC ENSDF archive
 
-LiveChart is a complementary distribution and comparison source, not a fully independent experimental dataset: both sources draw on ENSDF evaluations. The older source-recorded LiveChart extraction date and the newer archived ENSDF edition may account for some differences in coverage and values. Cross-source comparison and reconciliation remain pending.
+LiveChart is a complementary distribution and comparison source, not a fully independent experimental dataset: both sources draw on ENSDF evaluations. The older source-recorded LiveChart extraction date and the newer archived ENSDF edition may account for some differences in coverage and values. An initial cross-source comparison is documented below; scientific reconciliation remains pending.
 
 ### File integrity
 
@@ -180,6 +180,16 @@ SHA-256 of the processed CSV:
 
 The CSV contains extracted nuclear data only; no topographic heights have been calculated.
 
+## Cross-Source Validation
+
+An initial non-destructive comparison of the ENSDF-derived and IAEA LiveChart datasets has been completed. It identifies 3,365 shared nuclides, 33 ENSDF-only records and 21 LiveChart-only records. Of 2,772 shared numeric time pairs with no qualifiers, 2,665 have a maximum-to-minimum ratio of at most 1.01 after unit harmonization.
+
+- [Validation report](docs/source_validation.md)
+- [Full nuclide-by-nuclide comparison](data/validation/source_comparison.csv)
+- [Reproducible Python comparison script](scripts/compare_sources.py)
+
+This is a consistency audit, not independent scientific validation; conflicting records, qualifiers, energy widths, uncertainties and decay modes require further review. No source data or final heights were changed.
+
 ## Half-Life Transformation
 
 The new implementation will reuse the decreasing, normalized logarithmic function from the previous project, rather than the simple reciprocal function 1/T.
@@ -188,7 +198,7 @@ Proposed formula: H = 100 × ln(Tmax/T) / ln(Tmax/Tmin), clamped to the interval
 
 ## Status
 
-Initial ENSDF data extraction is complete. The original ENSDF archive, processed CSV, original IAEA LiveChart export and extraction methodology are available. Independent data validation and Blender script implementation remain pending.
+Initial ENSDF data extraction is complete. The original ENSDF archive, processed CSV, original IAEA LiveChart export and extraction methodology are available. An initial cross-source consistency audit is complete; scientific reconciliation and Blender script implementation remain pending.
 
 ## Project Language
 
