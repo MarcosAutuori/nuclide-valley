@@ -190,6 +190,27 @@ An initial non-destructive comparison of the ENSDF-derived and IAEA LiveChart da
 
 This is a consistency audit, not independent scientific validation; conflicting records, qualifiers, energy widths, uncertainties and decay modes require further review. No source data or final heights were changed.
 
+## Canonical Source Selection
+
+The project uses the ENSDF archive dated 2026-12-07 as the authoritative source snapshot for the initial valley. The IAEA LiveChart export is retained for provenance and comparison, but does not override the newer ENSDF snapshot.
+
+- Retain all 3,398 nuclides in the extracted ENSDF dataset.
+- Resolve disagreements in favor of ENSDF, including uncertain ground-state assignments; preserve their uncertainty status.
+- Exclude the 21 LiveChart-only records from the canonical dataset.
+- Keep ENSDF missing or unparsed values as such; do not backfill from the older LiveChart export.
+- No additional cross-source comparison of decay modes or uncertainties is required for the valley.
+- Preserve both raw files and the existing comparison report.
+
+### Proposed treatment of energy widths and time limits (pending approval)
+
+The following rules are proposed for the geometry-ready dataset, not for changes to the original data:
+
+- Only interpret energy-valued half-life fields as total level widths (Gamma) in the sense of the [ENSDF format manual](https://www.nndc.bnl.gov/ensdf/ensdf-manual.pdf). For a positive total width, estimate the equivalent half-life as `T = hbar * ln(2) / Gamma`. With Gamma in MeV, `T(s) ≈ 4.562e-22 / Gamma(MeV)`, as described in the [NUBASE2012 evaluation, section 2.3](https://amdc.impcas.ac.cn/nubase/nubase2012/Nubase2012-v3.pdf).
+- Preserve reported time and width fields unchanged; store derived times separately and identify them as width-derived. Do not apply this equation to unrelated energies or partial widths. Eight of the 34 width records have upper-limit qualifiers; their time equivalents are lower bounds. Invert inequality direction when converting width bounds to time bounds.
+- Preserve time limits and approximations as qualifiers. For visualization only, use the numerical bound or approximation as a proxy if approved. A lower time bound corresponds to an upper height bound under the decreasing height function, and vice versa. It is not an exact measured height.
+- Stable nuclides have zero height. Missing, unknown or unparsed half-lives have no assigned height; do not equate missing data with stability or maximum instability.
+- Retain the candidate ground-state flags. Compute no heights until the rules and height transformation parameters are confirmed.
+
 ## Half-Life Transformation
 
 The new implementation will reuse the decreasing, normalized logarithmic function from the previous project, rather than the simple reciprocal function 1/T.
