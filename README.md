@@ -247,6 +247,12 @@ SHA-256 of the canonical CSV:
 
 All records retain their original ground-state status. No height has been calculated, no missing value is imputed, and the older LiveChart export is not used to populate the canonical dataset.
 
+### Minimal half-life input
+
+[`nuclides_only_seconds_raw.csv`](data/processed/nuclides_only_seconds_raw.csv) is a three-column projection of the canonical dataset: `A,Z,Half_life_s`. It preserves all 3,398 records and contains 2,942 numeric values (including 34 estimates or bounds derived from total energy widths), 243 `stable` entries and 213 `missing` entries. Numeric values come from `Model_half_life_s`; unavailable or unparsed values are represented by `missing`. Qualifiers and provenance remain available in the canonical dataset; this reduced file deliberately omits them and uses the numeric bound or approximation as a modeling proxy. No height transformation is applied.
+
+SHA-256: `054c9d37b40016915ca00aa7d0f05384686a50a0d253e3bc817906087d40870f`
+
 ## Half-Life Transformation
 
 The new implementation will reuse the decreasing, normalized logarithmic function from the previous project, rather than the simple reciprocal function 1/T.
