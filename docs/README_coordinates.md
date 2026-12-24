@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Nuclide Valley uses a three-dimensional topographic representation of nuclear stability based on nuclide half-lives. Its horizontal coordinate system differs from that of the conventional chart of nuclides. This document compares four planar coordinate conventions: the original Segrè chart, the modern conventional chart, the representation used by Atkins and Jones, and the representation adopted by Nuclide Valley. It explains their mathematical relationships and the consequences for interpreting and constructing the valley.
+Nuclide Valley uses a three-dimensional topographic representation of nuclear stability based on nuclide half-lives. Several planar coordinate conventions are used to represent nuclides; Nuclide Valley adopts the mass number (A) and atomic number (Z) as its horizontal coordinates, respectively along the X- and Y-axes. This document compares four planar coordinate conventions: the original Segrè chart, the modern conventional chart, the representation used by Atkins and Jones, and the representation adopted by Nuclide Valley. It explains their mathematical relationships and the consequences for interpreting and constructing the valley.
 
 ## Historical Development
 
